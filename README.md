@@ -204,6 +204,8 @@ Refresh(BackGroundColor)
 ### 精灵绘制
 
 ```python
+Normal.Pixel(cls, PX, PY, SpriteLenth, SpriteHieght, SpriteList)
+Normal.Rect(cls, PX, PY, SpriteLenth, SpriteHieght, SpriteList, RectLenth)
 ColorPlate.Pixel(PX, PY, W, H, SpriteList, ColorList)
 ColorPlate.Rect (PX, PY, W, H, SpriteList, RectLenth, ColorList)
 ```
