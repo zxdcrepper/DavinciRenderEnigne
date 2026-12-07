@@ -366,7 +366,7 @@ xxx.DispChar(s, x, y, c, invert)   # 显示文字
 
 ## 十二、开源协议
 
-MIT License，详见仓库根目录 `LICENSE`。
+LGPL v2.1 License，详见仓库根目录 `LICENSE`。
 
 欢迎提交新硬件的修改版，按第十节的接口约定即可。
 分发衍生版本时保留原始版权声明与协议文本。
